@@ -1,3 +1,3 @@
 # static-js-probe
 
-Static test asset. `v1/probe.js` shows on which page it is executed. It makes no network requests and collects nothing.
+Static test asset. `probe.js` shows on which page it is executed and what a script can reach there, masked and on screen only. It sends nothing to any other site and collects nothing.
